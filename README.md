@@ -1,5 +1,5 @@
 # amt-proxy
-A websocket to amt proxy for MAAS power drivers.
+A webhook to amt proxy for MAAS power drivers.
 
 This is a very crude, quick and dirty script -- do not use for prodution
 
